@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+env_INVERSION/
+.vscode/
+
+# empty scratch leftovers, not part of the project
+docs
+Pruebas random diciembre 23/
